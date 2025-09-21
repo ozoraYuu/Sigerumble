@@ -1,0 +1,766 @@
+
+
+
+if gg.isPackageInstalled("sstool.only.com.sstool") then
+    i = 1
+    gg.alert("😡😡WARNING😡😡\n\n APPLICATIONS THAT HARMFUL SCRIPTS ARE DETECTED\n\n FOR SECURITY THE SCRIPT WAS AUTOMATICALLY DELETED")
+   trash = gg.getFile():match('[^/]+$')
+os.remove(trash)
+    gg.setVisible(false)
+    while true do
+      gg.setVisible(false)      
+      gg.setVisible(true)
+    end
+    return
+  end
+  
+  if gg.isPackageInstalled("com.guoshi.httpcanary") then
+    i = 1
+    gg.alert("😡😡WARNING😡😡\n\n APPLICATIONS THAT HARMFUL SCRIPTS ARE DETECTED\n\n FOR SECURITY THE SCRIPT WAS AUTOMATICALLY DELETED")
+   trash = gg.getFile():match('[^/]+$')
+os.remove(trash)
+    gg.setVisible(false)
+    while true do
+      gg.setVisible(false)      
+      gg.setVisible(true)
+    end
+    return
+  end
+
+if gg.isPackageInstalled("com.fnmods.sstool") then
+    i = 1
+    gg.alert("😡😡WARNING😡😡\n\n APPLICATIONS THAT HARMFUL SCRIPTS ARE DETECTED\n\n FOR SECURITY THE SCRIPT WAS AUTOMATICALLY DELETED")
+   trash = gg.getFile():match('[^/]+$')
+os.remove(trash)
+    gg.setVisible(false)
+    while true do
+      gg.setVisible(false)      
+      gg.setVisible(true)
+    end
+    return
+  end
+
+if gg.isPackageInstalled("com.guoshi.httpcanary.premium") then
+    i = 1
+    gg.alert("😡😡WARNING😡😡\n\n APPLICATIONS THAT HARMFUL SCRIPTS ARE DETECTED\n\n FOR SECURITY THE SCRIPT WAS AUTOMATICALLY DELETED")
+   trash = gg.getFile():match('[^/]+$')
+os.remove(trash)
+    gg.setVisible(false)
+    while true do
+      gg.setVisible(false)      
+      gg.setVisible(true)
+    end
+    return
+  end
+  
+if gg.isPackageInstalled("com.emanuelef.remote_capture") then
+    i = 1
+    gg.alert("😡😡WARNING😡😡\n\n APPLICATIONS THAT HARMFUL SCRIPTS ARE DETECTED\n\n FOR SECURITY THE SCRIPT WAS AUTOMATICALLY DELETED")
+   trash = gg.getFile():match('[^/]+$')
+os.remove(trash)
+    gg.setVisible(false)
+    while true do
+      gg.setVisible(false)      
+      gg.setVisible(true)
+    end
+    return
+  end
+
+LUA = 'Siege_Rumble[Auto Update].lua'
+GLabel = 'SIEGE RUMBLE'
+GProcess = 'com.blb.aos.siegerumble'
+GVersion = '(Auto-Update)'
+xbit = 64 
+LibResult = 1
+xlib = 'libil2cpp.so'
+xlibsize = 0
+xREV = 1  I={}
+xCNE = 0
+xSSE = 0
+XbitX = 2
+printx = '---------------------------------------------------------------'
+print(printx)
+xTAGx = 'KissMyAss'
+print(xTAGx)
+xMOTOx = 'Cheater Without Skill'
+print(xMOTOx)
+xLINKx = 'https://play.google.com/store/apps/details?id=com.blb.aos.siegerumble'
+print(xLINKx)
+print(LUA)
+print(GLabel..'  '..GVersion)
+print(printx)
+--███████████████████████
+--███████████████████████
+--███████████████████████
+gg.require('101.1')
+A={} for i = 1,100 do A[i]={} end
+apex=1
+gg.setVisible(false)
+v=gg.getTargetInfo()
+    if v==nil then
+        print("×× ERROR ××\n×× INVALID PROCESS SELECTED / OR NO ROOT ACCESS") 
+        gg.setVisible(true) os.exit()
+        return
+    end 
+------------------------------------------------------------------------------
+--AUalert="\nThis Script Auto-Updates\nPlease Wait...\n" 
+
+
+--===================================
+local scriptPath = gg.getFile() -- Ambil path script saat ini
+local Date = gg.makeRequest("http://www.whatismyip.org/")
+
+if Date == "The user did not allow access to the Internet." or 
+   Date == 'java.net.UnknownHostException: Unable to resolve host "www.whatismyip.org": No address associated with hostname' then
+  gg.alert("Please connect to the Internet to run this script.")
+  os.exit()
+else
+  local serverDate = Date['headers']['Date'][1]
+  -- Contoh: "Wed, 03 Jul 2025 12:34:56 GMT"
+  local months = {Jan="01",Feb="02",Mar="03",Apr="04",May="05",Jun="06",Jul="07",Aug="08",Sep="09",Oct="10",Nov="11",Dec="12"}
+  local day = string.sub(serverDate, 6, 7)
+  local mon = months[string.sub(serverDate, 9, 11)]
+  local year = string.sub(serverDate, 13, 16)
+  local today = tonumber(year .. mon .. day)
+
+  local expiredDate = 20290711-- Format: YYYYMMDD
+
+  if today >= expiredDate then
+    gg.alert("Script Has Expired!")
+    -- Coba hapus file script
+    trash = gg.getFile():match('[^/]+$')
+os.remove(trash)
+    gg.setVisible(false)
+    while true do
+      gg.setVisible(false)      
+      gg.setVisible(true)
+    end
+    return
+  end
+end
+
+off="[×] " on="[√] "
+
+b=1 w=2 d=4 f=16 q=32 e=64 
+XGCK=1
+gg.setVisible(false)
+
+
+local ozorayuu=gg.alert("════════════════════════════════════\nSIEGE RUMBLE [x64bit]\n\nSCRIPT NOT TESTED ON SOME OTHER VIRTUALS/DEVICE\n\nSORRY IF THE SCRIPT DOESN'T WORK\n\n════════════════════════════════════","[ENTER MENU]","","[ LINK ]")
+  
+    if ozorayuu==3 then 
+        gg.copyText("https://youtube.com/@riffkimochii8742?si=i44RoyawZOa6Vj03",true) 
+        gg.toast("Link Copied\nhttps://youtube.com/@riffkimochii8742?si=i44RoyawZOa6Vj03") 
+        gg.alert("Link Copied")
+        end
+if ozorayuu==3 then
+    local ozorayuu=gg.alert("SIEGE RUMBLE LATEST VERSION BY OZORAYUU [x64bit]\n\nSCRIPT AUTHOR : RIFF KIMOCHII","[ENTER MENU]","","[COPY LINK YT]")
+     end 
+sp=off
+ps=off
+b=1 w=2 d=4 f=16 q=32 e=64 
+function Main()
+local gameinfo = gg.getTargetInfo()
+local gameName = gameinfo and gameinfo.label or "Not found"
+local packageName = gameinfo and gameinfo.packageName or "Not found"
+local versionName = gameinfo and gameinfo.versionName or "Not found"
+
+local t = gg.multiChoice({
+sp..'𝙵𝚁𝙴𝙴 𝙿𝚄𝚁𝙲𝙷𝙰𝚂𝙴',
+ps..'𝚄𝙽𝙻𝙸𝙼𝙸𝚃𝙴𝙳 𝙿𝚄𝚁𝙲𝙷𝙰𝚂𝙴',
+'𝙸𝙽𝙵𝙾 [𝙽𝙾𝚃 𝚁𝙴𝙲𝙾𝙼𝙼𝙴𝙽𝙳𝙴𝙳]',
+'𝙴𝚇𝙸𝚃'}, nil,
+"╭ ─┉──┉──┉──┉───┉──¡! • !¡──┉───┉──┉──┉──┉─ ╮\n" ..
+" 𝐒𝐈𝐄𝐆𝐄_𝐑𝐔𝐌𝐁𝐋𝐄 𝐒𝐂𝐑𝐈𝐏𝐓 𝐆𝐀𝐌𝐄_𝐆𝐔𝐀𝐑𝐃𝐈𝐀𝐍\n" ..
+" 𝐕𝐞𝐫𝐬𝐢𝐨𝐧 𝐆𝐚𝐦𝐞  : " .. versionName .. "\n" ..
+"╰ ─┉──┉──┉──┉───┉──¡! • !¡──┉───┉──┉──┉──┉─ ╯\n" ..
+os.date("📅 %A, %d %B %Y\n⏰ %H:%M:%S") ..
+"\n⚠️ 𝗡𝗢𝗧 𝗦𝗔𝗙𝗘, 𝗨𝗦𝗘 𝗔𝗧 𝗬𝗢𝗨𝗥 𝗢𝗪𝗡 𝗥𝗜𝗦𝗞 ⚠️\n" ..
+"───────────────────────────────────────"
+)
+
+if t==nil then cancel() return end
+if t == nil then gg.sleep(1)
+else
+if t[1] then shop() end
+if t[2] then purchase() end
+if t[3] then info() end
+if t[4] then Exit() end
+end
+XGCK=-1
+end
+
+
+
+SP=0
+function loadingBar(teks, durasi)
+    local waktu = durasi or 3 
+    local panjang = 12        
+    local t = os.time()
+    local i = 1
+    while os.time() - t < waktu do
+        local bar = ""
+        for j=1, panjang do
+            if j <= i then
+                bar = bar .. "█"
+            else
+                bar = bar .. "░"
+            end
+        end
+        gg.toast(teks .. "\n[" .. bar .. "]")
+        gg.sleep(200) 
+        i = i + 1
+        if i > panjang then i = 1 end
+    end
+end
+
+function shop()
+    if SP==0 then        
+        loadingBar("🔍 Searching for Data", 5)
+        clear()
+        wait()
+        x="NEMNDHGCLLC" t=d o=0x44 class()
+        o=0xC t=d offset()        
+        x="100101~10000101" refine() t=d
+        check() if E==0 then error() return end 
+        o=0x8 t=d offset()
+        x1=gg.getResults(gg.getResultsCount())
+        x2=gg.getResults(gg.getResultsCount())
+        o=0x4 t=d offset()
+        x3=gg.getResults(gg.getResultsCount())
+        x4=gg.getResults(gg.getResultsCount())
+        o=0x8 t=d offset()
+        x5=gg.getResults(gg.getResultsCount())
+        x6=gg.getResults(gg.getResultsCount())
+        o=0x8 t=f offset()
+        x15=gg.getResults(gg.getResultsCount())
+        x16=gg.getResults(gg.getResultsCount())
+        o=0x4 t=f offset()
+        x17=gg.getResults(gg.getResultsCount())
+        x18=gg.getResults(gg.getResultsCount())
+        o=0x8 t=f offset()
+        x19=gg.getResults(gg.getResultsCount())
+        x20=gg.getResults(gg.getResultsCount())
+        clear()
+        SP=1
+    end
+
+    if sp==off then
+        for i, v in ipairs(x2) do v.value = 0 end
+        for i, v in ipairs(x4) do v.value = 2 end
+        for i, v in ipairs(x6) do v.value = 2 end
+        for i, v in ipairs(x16) do v.value = 0 end
+        for i, v in ipairs(x18) do v.value = 0 end
+        for i, v in ipairs(x20) do v.value = 0 end
+        gg.setValues(x2)
+        gg.setValues(x4)
+        gg.setValues(x6)
+        gg.setValues(x16)
+        gg.setValues(x18)
+        gg.setValues(x20)
+        sp=on
+        gg.toast("✅ Feature ON")
+    else
+        gg.setValues(x1)
+        gg.setValues(x3)
+        gg.setValues(x5)
+        gg.setValues(x15)
+        gg.setValues(x17)
+        gg.setValues(x19)
+        sp=off
+        gg.toast("❌ Feature OFF")
+    end
+end
+function loadingBar(teks, durasi)
+    local waktu = durasi or 3 
+    local panjang = 12        
+    local t = os.time()
+    local i = 1
+    while os.time() - t < waktu do
+        local bar = ""
+        for j=1, panjang do
+            if j <= i then
+                bar = bar .. "█"
+            else
+                bar = bar .. "░"
+            end
+        end
+        gg.toast(teks .. "\n[" .. bar .. "]")
+        gg.sleep(200) 
+        i = i + 1
+        if i > panjang then i = 1 end
+    end
+end
+
+
+PS=0
+function loadingBar(teks, durasi)
+    local waktu = durasi or 3 
+    local panjang = 12        
+    local t = os.time()
+    local i = 1
+    while os.time() - t < waktu do
+        local bar = ""
+        for j=1, panjang do
+            if j <= i then
+                bar = bar .. "█"
+            else
+                bar = bar .. "░"
+            end
+        end
+        gg.toast(teks .. "\n[" .. bar .. "]")
+        gg.sleep(200) 
+        i = i + 1
+        if i > panjang then i = 1 end
+    end
+end
+function purchase()
+if PS==0 then
+        loadingBar("🔍 Searching for Data", 5)
+        clear() wait()
+        x="NEMNDHGCLLC" t=d o=0x44 class()
+        o=0xC t=d offset()        
+        x="100101~10000101" refine() t=d
+        check() if E==0 then error() return end
+        o=0x34 t=d offset()
+        x7=gg.getResults(gg.getResultsCount())
+        x8=gg.getResults(gg.getResultsCount())
+        o=0x4 t=d offset()
+        x9=gg.getResults(gg.getResultsCount())
+        x10=gg.getResults(gg.getResultsCount())
+        o=0x8 t=d offset()
+        x11=gg.getResults(gg.getResultsCount())
+        x12=gg.getResults(gg.getResultsCount())
+        clear()
+        PS=1
+        
+        end
+        if ps==off then
+        for i, v in ipairs(x8) do
+            v.value = 0
+        end
+        for i, v in ipairs(x10) do
+            v.value = 0
+        end
+        for i, v in ipairs(x12) do
+            v.value = 0
+        end
+        gg.setValues(x8)
+        gg.setValues(x10)
+        gg.setValues(x12)
+        ps=on
+        gg.toast("✅ Feature ON")
+        else
+        gg.setValues(x7)
+        gg.setValues(x9)
+        gg.setValues(x11)
+        ps=off
+        gg.toast("❌ Feature OFF")
+end
+end
+
+
+function info()
+gg.setVisible(true)
+local ozorayuu=gg.alert[[⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀⠤⠤⠠⡖⠲⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⡠⠶⣴⣶⣄⠀⠀⠀⢀⣴⣞⣼⣴⣖⣶⣾⡷⣶⣿⣿⣷⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢸⠀⠀⠀⠙⢟⠛⠴⣶⣿⣿⠟⠙⣍⠑⢌⠙⢵⣝⢿⣽⡮⣎⢿⡦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⢱⡶⣋⠿⣽⣸⡀⠘⣎⢢⡰⣷⢿⣣⠹⣿⢸⣿⢿⠿⡦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⢧⡿⣇⡅⣿⣇⠗⢤⣸⣿⢳⣹⡀⠳⣷⣻⣼⢿⣯⡷⣿⣁⠒⠠⢄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⣼⣿⣧⡏⣿⣿⢾⣯⡠⣾⣸⣿⡿⣦⣙⣿⢹⡇⣿⣷⣝⠿⣅⣂⡀⠀⠡⢂⠄⣀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠇⠀⠀⠀⠀⣿⡟⣿⡇⡏⣿⣽⣿⣧⢻⡗⡇⣇⣤⣿⣿⣿⣧⣿⣿⡲⣭⣀⡭⠛⠁⠀⠀⠈⠀⠉⢂⢄⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠸⠀⠀⠀⠀⢻⣿⣇⣥⣏⣘⣿⣏⠛⠻⣷⠿⡻⡛⠷⡽⡿⣿⣿⣿⣷⠟⠓⠉⠢⢄⡀⠀⠀⠀⠀⠀⠁⠫⢢⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⢇⠀⠀⠀⢸⣾⣿⣽⣿⣏⣻⠻⠁⢠⠁⠀⠀⠀⠘⣰⣿⣿⢟⢹⢻⠀⠀⠀⠀⠀⠈⠒⢄⡀⠀⠀⠀⠀⠀⠀⠑⢄
+⠀⠀⠀⠀⠀⠀⠘⡄⠀⠀⢸⣯⣿⣿⣿⢷⡀⠀⠀⠀⠀⠀⠀⠀⠛⣩⣿⣿⢿⣾⣸⠀⠀⠀⠀⠀⠀⢀⡠⠚⠉⠉⠁⠀⠀⠀⢀⠌
+⠀⠀⠀⠀⠀⠀⠀⢡⠀⠀⠀⢟⣿⣯⡟⠿⡟⢇⡀⠀⠀⠐⠁⢀⢴⠋⡼⢣⣿⣻⡏⠀⠀⠀⣀⠄⠂⠁⠀⠀⠀⠀⠀⠀⢀⡤⠂⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠇⠀⠀⠈⠊⢻⣿⣜⡹⡀⠈⠱⠂⠤⠔⠡⢶⣽⡷⢟⡿⠕⠒⠀⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⡠⠐⠁⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠘⡄⠀⠀⠀⠀⢿⠿⠿⢿⠾⣽⡀⠀⠀⠀⠈⠻⣥⣃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠒⠁⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠰⡀⡀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣖⠂⠠⠐⠋⠀⠙⠳⣤⣠⠀⠀⠀⣀⠤⠒⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠵⡐⠄⠀⠀⠀⠀⠀⠀⠀⠈⢷⣄⡀⠀⠠⡀⠀⠈⠙⠶⣖⡉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡥⠈⠂⠀⠀⠀⠀⠀⠀⠀⣼⠉⠙⠲⣄⠈⠣⡀⠀⠀⠈⢻⡦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡄⠀⠀⠀⠀⠀⠀⠀⢠⠇⠀⠀⠀⠈⣷⡄⠈⠄⠀⠀⠀⢧⠀⠑⢄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡄⠀⠀⠀⡀⠀⢠⣿⣤⣤⣶⣶⣾⣿⣿⡄⢸⠀⠀⠀⢸⣄⣤⣼⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡄⠀⠀⠇⣠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⢸⠀⠀⠀⣼⣿⣿⣿⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣀⣀⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀⢀⣼⣿⣿⣿⡿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠉⠁⠀⠈⠉⠙⠛⠿⠿⠽⠿⠟⠛⡉⠛⠲⣿⣿⠿⡿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡇⠀⠀⢠⡏⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠋⠀⠀⣠⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡰⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢔⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⠒⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠄⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢀⡠⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠊⠀⠀⠀⠀⠀⣃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⡠⣻⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⢫⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣰⡿⣿⣿⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣧⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣼⠏⣸⣿⣷⢷⠙⣻⢶⣤⣄⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠾⠉⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠰⣏⠀⣿⣿⡘⣼⡇⠀⠁⠙⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠉⠁⠀⠀⣽⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢙⠓⠛⠘⣧⠾⢷⣄⠀⠀⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⠿⠋⠀⠀⠀⠀⠀⠀⣿⢟⢇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠸⠀⠀⠀⢸⣧⠀⠹⣆⠀⠀⠀⠀⠈⢻⣿⣿⡿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⣿⢂⠙⢿⡷⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⢃⠀⠀⠈⠙⠀⠀⠻⡄⠀⠀⠀⠀⠸⡀⠹⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡾⠐⠠⠀⠻⠬⠄⡒⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠈⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢣⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠘⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠐⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠑⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀]]
+gg.alert[[
+⠀⠀⠀⠀⠀⠀⠀⣀⣤⣶⣿⣿⣿⣿⣿⣿⣶⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⢀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣿⣿⣿⣿⣿⣟⣿⡏⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣿⣿⣿⣿⠟⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣿⣿⣿⣇⡀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢿⣿⣿⣟⣃⡤⠤⠿⠿⣿⣿⣿⣿⣿⣿⣿⡿⢿⣴⡶⠦⢤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢸⣿⣿⠟⠁⠀⠀⠀⢀⣿⣿⣿⣿⣿⣿⡆⠀⢿⣿⠁⠀⠀⠈⢦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢸⣿⠯⠀⢠⠀⠀⠀⣼⣿⣿⣿⣿⣿⣿⣧⠀⣿⡏⠀⠀⠀⢠⡀⢧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠸⣿⠀⠀⠘⡆⠀⣰⣿⣿⣿⣿⣿⣿⣿⣜⣷⣿⠁⠀⠀⠀⢸⡇⣸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⢻⠀⠀⠘⣿⢠⣿⣿⣿⣿⣿⣿⣟⠿⢿⠛⠁⠓⠆⠀⠀⣼⠁⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠘⡄⠀⠀⣾⣾⣷⣿⣿⣿⠿⢿⣿⣶⣾⣶⣶⣾⣷⣶⣶⣿⠘⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⡇⠀⠀⢹⣇⣾⣿⢿⡟⠀⠸⣿⡄⢹⡁⠀⠀⠀⠀⠈⢹⢰⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⡇⠀⠀⢸⣿⡟⠉⠘⣇⠀⠀⠉⠙⠺⡇⠀⠀⠀⠀⡓⠘⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣷⠀⠀⣼⡿⠧⠒⠒⠛⠛⠒⣶⢤⣄⣳⡀⣀⣀⡤⠥⠤⠬⢷⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⢀⣾⡤⠞⠉⠀⠀⠀⠀⠀⠀⠀⠀⠁⢹⣿⣿⡿⠑⠀⠀⠀⠀⠀⠈⠙⠓⠢⣤⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⢰⢋⣷⠊⠀⠀⠴⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⣿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠳⣌⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⢀⣯⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢻⡤⢄⡀⠀⠀⠀⠀⠀⠀⠀
+⢠⡴⢻⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⣗⡇⠀⠀⠀⠀⠀⠀⠀
+⠈⣷⣿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⡇⠀⠀⠀⠀⠀⠀⠀
+⠈⢿⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣇⠀⠀⠀⠀⠀⠀⠀
+⠀⣾⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⡿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⠀⠀⠀⠀⠀⠀⠀
+⠀⢹⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⣷⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡿⠀⠀⠀⠀⠀⠀⠀
+⠀⠸⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡾⣿⣿⣿⡟⢧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⠇⠀⠀⠀⠀⠀⠀⠀
+⠀⢀⡷⠖⠒⠲⢄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠚⢁⣢⣿⡿⡿⣇⠈⠙⠢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢞⡞⠀⠀⠀⣀⣀⡀⠀⠀
+⢠⠞⠀⠀⠀⠀⠀⠹⣶⢤⡀⠀⠀⠀⠀⠀⠀⣸⡇⠀⠀⠀⠈⡇⢀⠔⠒⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⠀⢀⡴⠊⠁⠀⠈⢦⡀
+⡞⠀⠀⠀⠀⠀⠀⠀⠙⠳⣽⣷⡀⠀⠀⠀⠀⣿⠇⠀⠀⠀⠀⡇⢻⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⢷⣶⡿⠀⠀⠀⠀⠀⠀⢧
+⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⣿⣿⢦⡀⠀⢠⢿⠀⠀⠀⠀⠀⢧⠈⠀⠀⠀⠀⣀⡤⠤⠤⠤⣴⣻⣳⠋⠀⠀⠀⠀⠀⠀⠀⠀⣾
+⢧⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣧⣏⡇⢹⡀⣸⡏⠀⠀⠀⠀⠀⠘⡆⠀⠀⣰⠋⠁⠀⠀⠀⢰⣳⣧⡇⠀⡆⠀⠀⠀⠀⠀⠀⢀⡟
+⠘⣆⠀⠀⠀⠀⠀⠀⣄⢧⣾⣿⣿⠁⠀⢷⡿⠀⠀⠀⠀⠀⠀⠀⢱⠀⡴⠃⠀⠀⠀⠀⠀⣾⣿⢧⣧⠀⡇⢰⠀⠀⠀⠀⠀⣼⠃
+⠀⠸⡄⠀⠀⠀⠀⠀⠈⣿⣿⡽⠃⠀⠀⢸⡇⠀⠀⠀⠀⠀⠀⠀⢸⢸⠁⠀⠀⠀⠀⠀⠀⠻⣿⣮⣿⣷⡇⠀⡄⠀⠀⠀⣔⡏⠀
+⠀⢰⠻⡄⠀⠀⠀⠀⠀⢹⣏⡄⠀⠀⢠⣿⠁⠀⠀⠀⠀⠀⠀⠀⠸⡌⠒⠀⠀⠀⠀⠀⠀⠀⢘⣻⣿⡟⠁⡀⠀⠀⠀⠀⠙⡇⠀
+⠀⡼⠰⢿⠀⠀⠀⠀⠀⠈⠛⣶⣦⣀⡾⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠓⠲⢤⣀⣠⠤⠴⠚⠉⠀⡼⠁⠀⠁⠀⠀⠀⠀⠀⢹⠀
+⠀⡇⠀⠈⠀⠀⡀⠀⠀⠀⠀⠹⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠁⠀⠀⠀⠀⢠⠀⠀⠀⢸⠀
+⠀⢧⠀⠀⠀⠀⠹⢤⡀⠀⠀⠀⣻⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡴⢲⠇⠀⠀⠀⠀⠀⠞⠀⠀⠀⣸⠀
+⠀⠈⠳⠤⣀⣀⣀⣀⡤⠤⠤⠤⠵⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠻⠯⢤⣀⣀⣀⡤⠤⠤⠤⠤⠴⠏⠀]]
+gg.alert[[⠀⠀⠀⠀⠀⠀⠀⠀⣠⣴⣶⡋⠉⠙⠒⢤⡀⠀⠀⠀⠀⠀ ⢠⠖⠉⠉⠙⠢⡄⠀
+⠀⠀⠀⠀⠀⠀⢀⣼⣟⡒⠒⠀⠀⠀⠀⠀⠙⣆⠀⠀⠀⢠⠃ :⠀:._.:    ⠹⡄
+⠀⠀⠀⠀⠀⠀⣼⠷⠖⠀⠀⠀⠀⠀⠀⠀⠀⠘⡆⠀⠀⡇⠀ :⠀: :  :⠀ ⠀⢷
+⠀⠀⠀⠀⠀⠀⣷⡒⠀⠀⢐⣒⣒⡒⠀⣐⣒⣒⣧⠀⠀⡇⠀⢠⢤⢠⡠⠀⠀  ⢸
+⠀⠀⠀⠀⠀⢰⣛⣟⣂⠀⠘⠤⠬⠃⠰⠑⠥⠊⣿⠀⢴⠃⠀⠘⠚⠘⠑⠐  ⠀⢸
+⠀⠀⠀⠀⠀⢸⣿⡿⠤⠀⠀⠀⠀⠀⢀⡆⠀⠀⣿⠀⠀⡇⠀⠀i`m ok⠀ ⣸
+⠀⠀⠀⠀⠀⠈⠿⣯⡭⠀⠀⠀⠀⢀⣀⠀⠀⠀⡟⠀⠀⢸⠀⠀⠀⠀⠀⠀⢠⠏
+⠀⠀⠀⠀⠀⠀⠀⠈⢯⡥⠄⠀⠀⠀⠀⠀⠀⡼⠁⠀⠀⠀⠳⢄⣀⣀⣀⡴⠃⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢱⡦⣄⣀⣀⣀⣠⠞⠁⠀⠀⠀⠀⠀⠀⠈⠉⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢀⣤⣾⠛⠃⠀⠀⠀⢹⠳⡶⣤⡤⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣠⢴⣿⣿⣿⡟⡷⢄⣀⣀⣀⡼⠳⡹⣿⣷⠞⣳⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⢰⡯⠭⠹⡟⠿⠧⠷⣄⣀⣟⠛⣦⠔⠋⠛⠛⠋⠙⡆⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⢸⣿⠭⠉⠀⢠⣤⠀⠀⠀⠘⡷⣵⢻⠀⠀⠀⠀⣼⠀⣇⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⡇⣿⠍⠁⠀⢸⣗⠂⠀⠀⠀⣧⣿⣼⠀⠀⠀⠀⣯⠀⢸⠀⠀⠀⠀⠀⠀⠀]]
+  
+ gg.setVisible(false)
+local ozorayuu=gg.alert(" Contact the creator,For new update version\n\n Telegram:Riffavenue\n\nScript only for x64bit","[BACK MENU]","","[ LINK ]")
+  
+    if ozorayuu==3 then 
+        gg.copyText("https://t.me/Riffavenue",false) 
+        gg.toast("Link Copied\nhttps://t.me/Riffavenue")
+     end 
+
+end   
+
+
+function back()
+Main()
+end
+
+function cancel()
+gg.toast("CANCELLED")
+end 
+
+function Exit()
+gg.clearList()
+gg.clearResults()
+print("ᴛʜᴀɴᴋ ʏᴏᴜ")
+print("❤️")
+gg.setVisible(true)
+os.exit()
+end
+
+function class()
+gg.clearResults()
+if true then
+    local org = gg.searchNumber
+    local hook = function(FFF)
+        gg.setVisible(false)
+        local ret = org(FFF)
+        if gg.isVisible(true) then
+     while true do 
+     for i = 1, 10000 do
+     gg.setVisible(false)
+     gg.clearResults()
+     gg.toast("ERROR,DON'T OPEN GG WHILE RUNNING SCRIPT !")
+     end
+     gg.toast("ERROR,DON'T OPEN GG WHILE RUNNING SCRIPT !")
+     gg.clearResults()
+     gg.clearList()
+     return ret
+    end
+    end
+    end
+    gg.searchNumber = hook
+end
+
+gg.clearResults()
+gg.setRanges(gg.REGION_OTHER | gg.REGION_ANONYMOUS | gg.REGION_C_ALLOC) 
+gg.searchNumber(":"..x,1)
+    if gg.getResultsCount()==0 then E=0 return end 
+apexu=nil apexu=gg.getResults(1)
+gg.getResults(gg.getResultsCount())
+gg.refineNumber(tonumber(apexu[1].value),1)
+apexu=nil apexu=gg.getResults(gg.getResultsCount())
+gg.clearResults()
+    for i, v in ipairs(apexu) do apexu[i].address=apexu[i].address-1 apexu[i].flags=1
+    end
+apexu=gg.getValues(apexu) apexa={} apexaa=1 
+    for i, v in pairs(apexu) do
+        if apexu[i].value==0 then
+        apexa[apexaa]={} apexa[apexaa].address=apexu[i].address apexa[apexaa].flags=1 apexaa=apexaa+1
+        end
+    end   
+if #(apexa)==0 then gg.clearResults() E=0 return end 
+u=nil
+    for i, v in ipairs(apexa) do apexa[i].address=apexa[i].address+#(x)+1 apexa[i].flags=1
+    end  
+apexa=gg.getValues(apexa) apexs=nil apexs={} apexbb=1
+    for i, v in ipairs(apexa) do
+        if apexa[i].value==0 then apexs[apexbb]={} apexs[apexbb].address=apexa[i].address apexs[apexbb].flags=1 apexbb=apexbb+1
+        end
+    end
+if #(apexs)==0 then gg.clearResults() E=0 return end 
+apexa=nil
+    for i, v in ipairs(apexs) do apexs[i].address=apexs[i].address-#(x) apexs[i].flags=1
+    end
+gg.loadResults(apexs) 
+gg.searchPointer(0)
+if gg.getResultsCount()==0 then E=0 return end   
+apexu=gg.getResults(gg.getResultsCount())
+gg.clearResults() 
+if gg.getTargetInfo().x64 then apexo1=48 apexo2=56 apexvt=32 else apexo1=24 apexo2=28 apexvt=4 end
+ERROR=0 
+::TRYAGAIN:: 
+apexy=nil apexy={} apexz=nil apexz={} 
+    for i, v in ipairs(apexu) do
+    apexy[i]={} apexy[i].address=apexu[i].address+apexo1 apexy[i].flags=apexvt
+    apexz[i]={} apexz[i].address=apexu[i].address+apexo2 apexz[i].flags=apexvt
+    end 
+apexy=gg.getValues(apexy) apexz=gg.getValues(apexz) apexp=nil apexp={} apexxx=1
+    for i, v in ipairs(apexy) do
+        if apexy[i].value==apexz[i].value and #(tostring(apexy[i].value))>=8 then
+        apexp[apexxx]=apexy[i].value
+        apexxx=apexxx+1
+        end
+    end
+apexxx=nil apexy=nil apexz=nil
+    if #(apexp)==0 and ERROR==0 then
+        if gg.getTargetInfo().x64 then apexo1=32 apexo2=40 else apexo1=16 apexo2=20 end 
+    ERROR=2 
+    goto TRYAGAIN
+    end    
+if #(apexp)==0 and ERROR==2 then E=0 return end
+gg.setRanges(gg.REGION_ANONYMOUS) 
+gg.clearResults() apexxxx=1
+    for i, v in ipairs(apexp) do
+    gg.toast("Please Wait...") 
+    gg.searchNumber(tonumber(apexp[i]),apexvt)
+        if gg.getResultsCount()~=0 then
+        apexxx=nil apexxx=gg.getResults(gg.getResultsCount()) gg.clearResults()
+            for apexq=1,#(apexxx) do apexxx[apexq].name="APEX[GG]v2"
+            end
+        gg.addListItems(apexxx) apexxxx=apexxxx+1
+        end
+    gg.clearResults()
+    end 
+apexu=nil apexp=nil apexxx=nil apexq=nil 
+if apexxxx==1 then gg.clearResults() E=0 return end
+apexxxx=nil apexload={} apexremove={} apexxx=1
+apexu=gg.getListItems()
+    for i, v in ipairs(apexu) do
+        if apexu[i].name=="APEX[GG]v2" then 
+        apexload[apexxx]={} apexload[apexxx].address=apexu[i].address+o apexload[apexxx].flags=t
+        apexremove[apexxx]={} apexremove[apexxx]=apexu[i] apexxx=apexxx+1
+        end
+    end 
+apexload=gg.getValues(apexload) gg.loadResults(apexload) gg.removeListItems(apexremove) 
+end
+--███████████████████████
+
+b=1 w=2 d=4 f=16 q=32 e=64 
+
+function clears()
+gg.clearListItems()
+end
+
+function clear()
+gg.getResults(gg.getResultsCount())
+gg.clearResults()
+end
+------------------------------------------------------------------------------  
+function search()
+gg.clearResults()
+if true then
+    local org = gg.searchNumber
+local hook = function(...)
+    gg.setVisible(false)
+    local ret = org(...)
+    if gg.isVisible(true) then
+        while true do 
+            for i = 1, 10000 do
+                gg.setVisible(false)
+                gg.clearResults()
+                gg.toast("ERROR, DON'T OPEN GG WHILE RUNNING SCRIPT !")
+            end
+            gg.toast("ERROR, DON'T OPEN GG WHILE RUNNING SCRIPT !")
+            gg.clearResults()
+            gg.clearList()
+            return ret
+        end
+    end
+    return ret
+end
+gg.searchNumber = hook
+end
+gg.getResults(gg.getResultsCount())
+gg.clearResults()
+gg.searchNumber(x, t, false, gg.SIGN_EQUAL, 0, -1)
+end 
+------------------------------------------------------------------------------  
+
+--███████████████████████
+------------------------------------------------------------------------------  
+function cancel()
+gg.toast("CANCELLED")
+end 
+------------------------------------------------------------------------------  
+------------------------------------------------------------------------------  
+function error()
+gg.toast("× ERROR ×")
+gg.sleep(1000)
+end 
+------------------------------------------------------------------------------  
+function clear()
+gg.clearList()
+gg.clearResults()
+end
+------------------------------------------------------------------------------  
+function get()
+gg.getResults(gg.getResultsCount())
+end 
+------------------------------------------------------------------------------  
+------------------------------------------------------------------------------  
+function refine()
+gg.refineNumber(x,t) 
+end 
+------------------------------------------------------------------------------  
+function refinenot()
+gg.refineNumber(x,t,false,gg.SIGN_NOT_EQUAL) 
+end 
+------------------------------------------------------------------------------  
+function edit()
+gg.getResults(gg.getResultsCount())
+gg.editAll(x,t) 
+end 
+------------------------------------------------------------------------------  
+function check()
+E=nil E=gg.getResultsCount()
+end 
+------------------------------------------------------------------------------  
+------------------------------------------------------------------------------  
+------------------------------------------------------------------------------  
+function freeze()
+frz=nil 
+frz=gg.getResults(gg.getResultsCount())
+    for i, v in ipairs(frz) do 
+        frz[i].freeze = true
+    end
+gg.addListItems(frz) 
+end 
+-------+
+function wait()
+gg.toast("Warning : Don't Touch GG While Running Script\nPlease Wait..") 
+end 
+------------------------------------------------------------------------------  
+-----------------------
+ if v.processName~=GProcess then
+        print("This Script is For:\n    "..GLabel.."\n    "..GProcess.."\nYou Selected:\n    "..v.label.."\n    "..v.processName)
+        gg.setVisible (true) os.exit()
+        return
+    end 
+------------------------------------------------------------------------------
+    if v.x64 then bitx=64 xBITx="[x64]" else bitx=32 xBITx="[x32]" end 
+        print(xBITx)  
+        print(printx)  
+------------------------------------------------------------------------------
+    if XbitX==1 then 
+        if bitx~=xbit then 
+            print("This Script is For "..xbit.."bit Process\nYour Process is "..bitx.."bit")
+            gg.setVisible(true) os.exit()
+            return
+        end 
+    end 
+------------------------------------------------------------------------------
+--███████████████████████
+------------------------------------------------------------------------------  
+function clear()
+gg.getResults(gg.getResultsCount())
+gg.clearResults()
+end
+------------------------------------------------------------------------------  
+------------------------------------------------------------------------------  
+function refine()
+gg.refineNumber(x,t) 
+end 
+------------------------------------------------------------------------------  
+function check()
+E=nil E=gg.getResultsCount()
+end 
+------------------------------------------------------------------------------  
+function offset()
+o=tonumber(o) addoff=nil 
+addoff=gg.getResults(gg.getResultsCount())
+    for i, v in ipairs(addoff) do
+        addoff[i].address=addoff[i].address+o
+        addoff[i].flags=t
+    end
+gg.loadResults(addoff) 
+end 
+--███████████████████████
+------------------------------------------------------------------------------  
+function cancel()
+gg.toast("CANCELLED")
+end 
+------------------------------------------------------------------------------  
+
+------------------------------------------------------------------------------  
+function error()
+gg.toast("× ERROR ×")
+gg.sleep(1000)
+end 
+------------------------------------------------------------------------------  
+function exit()
+gg.getListItems()
+gg.clearList()
+gg.getResults(gg.getResultsCount())
+gg.clearResults()
+gg.toast("[ EXIT ]")  
+    if xhaX~=nil then 
+        print(printx) 
+        print(xhaX) 
+        print(printx)  
+    end 
+gg.setVisible(true) 
+os.exit()
+return
+end 
+--███████████████████████
+while true do
+    if gg.isVisible() or XGCK==1 then
+        gg.setVisible(false) XGCK=0 
+        Main() 
+       
+    end 
+end 
